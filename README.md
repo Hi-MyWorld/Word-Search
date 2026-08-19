@@ -27,20 +27,3 @@ There are several programming languages hidden in the above square.
 Words can be hidden in all kinds of directions: left-to-right, right-to-left, vertical and diagonal.
 
 Given a puzzle and a list of words return the location of the first and last letter of each word.
-
-## Source
-
-### Created by
-
-- @behrtam
-
-### Contributed to by
-
-- @cmccandless
-- @Dog
-- @dvermd
-- @josix
-- @N-Parsons
-- @pheanex
-- @thomasjpfan
-- @tqa236
